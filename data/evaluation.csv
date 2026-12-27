@@ -7835,3 +7835,7 @@ player_id,prediction_date,predicted,actual,correct,resolved_date
 630,2026-12-27,rise,none,False,
 26,2026-12-27,rise,none,False,
 83,2026-12-27,fall,none,False,
+457,2026-12-27,rise,none,False,
+429,2026-12-27,rise,none,False,
+545,2026-12-27,rise,none,False,
+642,2026-12-27,rise,none,False,
