@@ -1,0 +1,485 @@
+player_id,web_name,first_name,second_name,team,team_id,position,price,now_cost,ownership,transfers_in_event,transfers_out_event,status,snapshot_time
+1,Raya,David,Raya Martín,Arsenal,1,1,6.2,62,42.7,17036,23898,a,2026-12-31T04:27:32.363908
+2,Arrizabalaga,Kepa,Arrizabalaga Revuelta,Arsenal,1,1,4.9,49,0.1,23,89,a,2026-12-31T04:27:32.363908
+3,Meslier,Illan,Meslier,Arsenal,1,1,4.8,48,0.0,11,14,a,2026-12-31T04:27:32.363908
+4,Gabriel,Gabriel,dos Santos Magalhães,Arsenal,1,2,8.4,84,31.4,24175,28796,a,2026-12-31T04:27:32.363908
+5,J.Timber,Jurriën,Timber,Arsenal,1,2,6.5,65,1.5,3725,4166,a,2026-12-31T04:27:32.363908
+6,Saliba,William,Saliba,Arsenal,1,2,6.0,60,2.2,27706,2549,a,2026-12-31T04:27:32.363908
+7,Lewis-Skelly,Myles,Lewis-Skelly,Arsenal,1,3,5.2,52,0.4,78,285,a,2026-12-31T04:27:32.363908
+8,Calafiori,Riccardo,Calafiori,Arsenal,1,2,5.4,54,33.0,6386,132526,a,2026-12-31T04:27:32.363908
+9,Hincapie,Piero,Hincapié,Arsenal,1,2,5.2,52,1.0,20764,614,a,2026-12-31T04:27:32.363908
+10,White,Benjamin,White,Arsenal,1,2,5.2,52,4.0,6472,7523,a,2026-12-31T04:27:32.363908
+11,Mosquera,Cristhian,Mosquera,Arsenal,1,2,5.0,50,1.0,107,437,a,2026-12-31T04:27:32.363908
+13,Rice,Declan,Rice,Arsenal,1,3,7.4,74,11.1,4719,16840,a,2026-12-31T04:27:32.363908
+14,Eze,Eberechi,Eze,Arsenal,1,3,6.2,62,1.0,359,1932,a,2026-12-31T04:27:32.363908
+15,Ødegaard,Martin,Ødegaard,Arsenal,1,3,6.9,69,22.5,61997,25592,a,2026-12-31T04:27:32.363908
+16,Madueke,Noni,Madueke,Arsenal,1,3,6.2,62,0.7,2128,1703,a,2026-12-31T04:27:32.363908
+17,Merino,Mikel,Merino Zazón,Arsenal,1,3,5.6,56,0.3,100,287,a,2026-12-31T04:27:32.363908
+19,Zubimendi,Martín,Zubimendi Ibáñez,Arsenal,1,3,5.2,52,0.4,47,113,a,2026-12-31T04:27:32.363908
+20,Dowman,Max,Dowman,Arsenal,1,3,5.2,52,0.1,202,84,a,2026-12-31T04:27:32.363908
+25,Gyökeres,Viktor,Gyökeres,Arsenal,1,4,6.9,69,2.7,626,1547,a,2026-12-31T04:27:32.363908
+26,Havertz,Kai,Havertz,Arsenal,1,4,7.6,76,8.9,37539,8704,a,2026-12-31T04:27:32.363908
+31,Konsa,Ezri,Konsa Ngoyo,Arsenal,1,2,4.5,45,14.3,4453,52284,a,2026-12-31T04:27:32.363908
+452,Bruno G.,Bruno,Guimarães Rodriguez Moura,Arsenal,1,3,6.7,67,1.7,698,2041,a,2026-12-31T04:27:32.363908
+557,Tzolis,Christos,Tzolis,Arsenal,1,3,6.0,60,4.0,23291,1626,a,2026-12-31T04:27:32.363908
+29,M.Bizot,Marco,Bizot,Aston Villa,2,1,4.4,44,0.1,43,54,a,2026-12-31T04:27:32.363908
+32,Cash,Matty,Cash,Aston Villa,2,2,4.3,43,2.9,2031,1723,a,2026-12-31T04:27:32.363908
+34,Pau,Pau,Torres,Aston Villa,2,2,4.4,44,0.4,1210,417,a,2026-12-31T04:27:32.363908
+35,Bogarde,Lamare,Bogarde,Aston Villa,2,3,4.8,48,0.0,24,32,a,2026-12-31T04:27:32.363908
+36,Maatsen,Ian,Maatsen,Aston Villa,2,2,4.4,44,0.7,4725,777,a,2026-12-31T04:27:32.363908
+41,Buendía,Emiliano,Buendía Stati,Aston Villa,2,3,5.6,56,0.7,273,984,a,2026-12-31T04:27:32.363908
+45,McGinn,John,McGinn,Aston Villa,2,3,5.3,53,3.0,6786,4275,a,2026-12-31T04:27:32.363908
+46,Barkley,Ross,Barkley,Aston Villa,2,3,4.8,48,0.2,84,156,a,2026-12-31T04:27:32.363908
+47,Kamara,Boubacar,Kamara,Aston Villa,2,3,4.9,49,0.3,634,538,a,2026-12-31T04:27:32.363908
+50,Burrowes,Bradley,Burrowes,Aston Villa,2,3,4.3,43,0.4,86,317,a,2026-12-31T04:27:32.363908
+51,George Hemmings,George,Hemmings,Aston Villa,2,3,4.2,42,0.7,921,1074,a,2026-12-31T04:27:32.363908
+52,Alysson,Alysson Edward Franco,da Rocha dos Santos,Aston Villa,2,3,5.1,51,4.2,15295,15493,a,2026-12-31T04:27:32.363908
+53,Manzambi,Johan,Manzambi,Aston Villa,2,3,6.4,64,12.5,92936,11379,a,2026-12-31T04:27:32.363908
+54,Gomes,Joao,Gomes,Aston Villa,2,3,5.5,55,0.1,41,434,a,2026-12-31T04:27:32.363908
+56,Abraham,Tammy,Abraham,Aston Villa,2,4,5.5,55,0.2,141,208,a,2026-12-31T04:27:32.363908
+160,Garnacho,Alejandro,Garnacho Ferreyra,Aston Villa,2,3,5.6,56,0.2,47,111,a,2026-12-31T04:27:32.363908
+166,N.Jackson,Nicolas,Jackson,Aston Villa,2,4,7.0,70,29.7,54620,78287,a,2026-12-31T04:27:32.363908
+582,Madjo,Brian,Madjo,Aston Villa,2,4,5.3,53,0.2,224,685,a,2026-12-31T04:27:32.363908
+596,Ruggeri,Matteo,Ruggeri,Aston Villa,2,2,4.3,43,0.0,28,25,a,2026-12-31T04:27:32.363908
+597,Suzuki,Zion,Suzuki,Aston Villa,2,1,5.1,51,3.7,4774,3910,a,2026-12-31T04:27:32.363908
+606,Rowe,Triston,Rowe,Aston Villa,2,2,3.9,39,0.1,87,82,a,2026-12-31T04:27:32.363908
+611,Wan-Bissaka,Aaron,Wan-Bissaka,Aston Villa,2,2,4.5,45,0.2,179,248,a,2026-12-31T04:27:32.363908
+630,Harwood-Bellis,Taylor,Harwood-Bellis,Aston Villa,2,2,4.5,45,0.1,648,154,a,2026-12-31T04:27:32.363908
+631,Mbaye,Ibrahim,Mbaye,Aston Villa,2,3,6.0,60,0.1,386,512,a,2026-12-31T04:27:32.363908
+667,Wright,James,Wright,Aston Villa,2,1,4.0,40,0.3,126,285,a,2026-12-31T04:27:32.363908
+672,Cissé,Modou Kéba,Cissé,Aston Villa,2,2,4.5,45,0.0,48,30,a,2026-12-31T04:27:32.363908
+57,Petrović,Đorđe,Petrović,Bournemouth,3,1,4.5,45,3.9,3070,3599,a,2026-12-31T04:27:32.363908
+58,Forster,Fraser,Forster,Bournemouth,3,1,3.9,39,2.8,953,1565,a,2026-12-31T04:27:32.363908
+61,Truffert,Adrien,Truffert,Bournemouth,3,2,5.4,54,2.6,388,8224,a,2026-12-31T04:27:32.363908
+62,Diakité,Bafodé,Diakité,Bournemouth,3,2,4.9,49,0.1,109,116,a,2026-12-31T04:27:32.363908
+63,Milosavljević,Veljko,Milosavljevic,Bournemouth,3,2,4.9,49,0.0,44,29,a,2026-12-31T04:27:32.363908
+64,Smith,Adam,Smith,Bournemouth,3,2,4.5,45,0.3,334,896,a,2026-12-31T04:27:32.363908
+65,J.Araujo,Julián,Araujo Zúñiga,Bournemouth,3,2,4.4,44,0.0,71,20,a,2026-12-31T04:27:32.363908
+66,Soler,Julio,Soler Barreto,Bournemouth,3,2,4.0,40,0.2,614,176,a,2026-12-31T04:27:32.363908
+67,Rayan,Rayan Vitor,Simplício Rocha,Bournemouth,3,3,6.3,63,1.6,383,3664,a,2026-12-31T04:27:32.363908
+68,Tavernier,Marcus,Tavernier,Bournemouth,3,3,6.6,66,25.8,3193,241830,a,2026-12-31T04:27:32.363908
+69,Scott,Alex,Scott,Bournemouth,3,3,5.9,59,2.0,454,1521,a,2026-12-31T04:27:32.363908
+70,Kluivert,Justin,Kluivert,Bournemouth,3,3,5.9,59,1.2,3242,2614,a,2026-12-31T04:27:32.363908
+71,Cook,Lewis,Cook,Bournemouth,3,3,4.8,48,0.1,77,101,a,2026-12-31T04:27:32.363908
+72,Gannon-Doak,Ben,Gannon-Doak,Bournemouth,3,3,4.7,47,0.0,41,66,a,2026-12-31T04:27:32.363908
+73,Adams,Tyler,Adams,Bournemouth,3,3,5.0,50,0.3,906,477,a,2026-12-31T04:27:32.363908
+74,Brooks,David,Brooks,Bournemouth,3,3,4.9,49,0.0,117,48,a,2026-12-31T04:27:32.363908
+77,Adli,Amine,Adli,Bournemouth,3,3,4.8,48,0.0,74,120,a,2026-12-31T04:27:32.363908
+78,Kroupi.Jr,Junior,Kroupi,Bournemouth,3,3,7.3,73,0.6,741,2701,a,2026-12-31T04:27:32.363908
+79,Evanilson,Francisco Evanilson,de Lima Barbosa,Bournemouth,3,4,6.5,65,19.1,2790,169446,a,2026-12-31T04:27:32.363908
+81,Rodríguez,Álvaro,Rodríguez,Bournemouth,3,4,6.0,60,0.2,245,277,a,2026-12-31T04:27:32.363908
+566,Silva,António João,Pereira de Albuquerque Tavares da Silva,Bournemouth,3,2,5.3,53,8.0,22538,6974,a,2026-12-31T04:27:32.363908
+608,Jebbison,Daniel,Jebbison,Bournemouth,3,4,4.9,49,0.1,56,98,a,2026-12-31T04:27:32.363908
+615,Di Gregorio,Michele,Di Gregorio,Bournemouth,3,1,4.5,45,0.0,42,54,a,2026-12-31T04:27:32.363908
+82,Kelleher,Caoimhín,Kelleher,Brentford,4,1,5.0,50,5.9,4376,3384,a,2026-12-31T04:27:32.363908
+83,Valdimarsson,Hákon Rafn,Valdimarsson,Brentford,4,1,4.4,44,0.2,38,734,a,2026-12-31T04:27:32.363908
+85,Van den Berg,Sepp,van den Berg,Brentford,4,2,4.9,49,1.0,4266,1080,a,2026-12-31T04:27:32.363908
+86,Lewis-Potter,Keane,Lewis-Potter,Brentford,4,3,5.7,57,4.9,6817,19171,a,2026-12-31T04:27:32.363908
+87,Ajer,Kristoffer,Ajer,Brentford,4,2,4.8,48,8.5,11850,6799,a,2026-12-31T04:27:32.363908
+88,Kayode,Michael,Kayode,Brentford,4,2,4.6,46,8.0,5154,6160,a,2026-12-31T04:27:32.363908
+92,Ji-soo,Kim,Ji-soo,Brentford,4,2,4.4,44,0.0,12,20,a,2026-12-31T04:27:32.363908
+94,Schade,Kevin,Schade,Brentford,4,3,5.7,57,5.8,1845,11302,a,2026-12-31T04:27:32.363908
+95,O.Dango,Dango,Ouattara,Brentford,4,3,6.4,64,6.1,3491,45485,a,2026-12-31T04:27:32.363908
+96,Damsgaard,Mikkel,Damsgaard,Brentford,4,3,5.2,52,0.4,404,669,a,2026-12-31T04:27:32.363908
+98,Janelt,Vitaly,Janelt,Brentford,4,3,5.0,50,1.3,789,1909,a,2026-12-31T04:27:32.363908
+99,Milambo,Antoni,Milambo,Brentford,4,3,5.0,50,0.0,10,5,a,2026-12-31T04:27:32.363908
+100,Carvalho,Fábio,Freitas Gouveia Carvalho,Brentford,4,3,5.0,50,0.0,82,34,a,2026-12-31T04:27:32.363908
+102,Yarmoliuk,Yehor,Yarmoliuk,Brentford,4,3,4.6,46,0.3,240,318,a,2026-12-31T04:27:32.363908
+103,Dasilva,Josh,Dasilva,Brentford,4,3,4.8,48,0.0,18,16,a,2026-12-31T04:27:32.363908
+105,Anthony,Jaidon,Anthony,Brentford,4,3,5.9,59,0.7,3608,1303,a,2026-12-31T04:27:32.363908
+106,Thiago,Igor Thiago,Nascimento Rodrigues,Brentford,4,4,8.0,80,13.2,19799,18717,a,2026-12-31T04:27:32.363908
+107,Furo,Kaye,Furo,Brentford,4,4,4.4,44,0.4,201,302,a,2026-12-31T04:27:32.363908
+565,M.Sangaré,Mamadou,Sangaré,Brentford,4,3,5.2,52,4.3,273,3867,a,2026-12-31T04:27:32.363908
+620,Diouf,El Hadji Malick,Diouf,Brentford,4,2,4.4,44,0.1,72,131,a,2026-12-31T04:27:32.363908
+657,Nunes,Gustavo,Nunes Fernandes Gomes,Brentford,4,3,4.5,45,0.0,47,61,a,2026-12-31T04:27:32.363908
+660,Fredrick,Benjamin,Fredrick,Brentford,4,2,4.0,40,0.0,45,40,a,2026-12-31T04:27:32.363908
+661,Balcombe,Ellery,Balcombe,Brentford,4,1,4.0,40,0.2,2006,414,a,2026-12-31T04:27:32.363908
+109,Verbruggen,Bart,Verbruggen,Brighton,5,1,5.0,50,29.4,21481,15519,a,2026-12-31T04:27:32.363908
+111,Steele,Jason,Steele,Brighton,5,1,3.8,38,3.0,2977,2981,a,2026-12-31T04:27:32.363908
+113,F.Kadıoğlu,Ferdi,Kadıoğlu,Brighton,5,2,4.3,43,1.5,3879,1590,a,2026-12-31T04:27:32.363908
+114,Boscagli,Olivier,Boscagli,Brighton,5,2,4.5,45,0.7,1053,1561,a,2026-12-31T04:27:32.363908
+115,De Cuyper,Maxim,De Cuyper,Brighton,5,2,5.9,59,56.9,31545,9024,a,2026-12-31T04:27:32.363908
+117,Coppola,Diego,Coppola,Brighton,5,2,4.5,45,0.0,32,17,a,2026-12-31T04:27:32.363908
+119,Costinha,João Pedro,Loureiro da Costa,Brighton,5,2,4.5,45,0.1,69,134,a,2026-12-31T04:27:32.363908
+120,Svoboda,Michael,Svoboda,Brighton,5,2,5.0,50,0.1,81,106,a,2026-12-31T04:27:32.363908
+122,Minteh,Yankuba,Minteh,Brighton,5,3,5.8,58,0.1,107,151,a,2026-12-31T04:27:32.363908
+123,Hinshelwood,Jack,Hinshelwood,Brighton,5,3,5.8,58,0.9,3783,2348,a,2026-12-31T04:27:32.363908
+124,Groß,Pascal,Groß,Brighton,5,3,6.4,64,49.6,24776,24748,a,2026-12-31T04:27:32.363908
+125,Georginio,Georginio,Rutter,Brighton,5,4,5.1,51,0.3,218,461,a,2026-12-31T04:27:32.363908
+126,O'Riley,Matt,O'Riley,Brighton,5,3,5.4,54,0.1,50,37,a,2026-12-31T04:27:32.363908
+127,Gomez,Diego,Gómez Amarilla,Brighton,5,3,5.1,51,7.5,23912,15032,a,2026-12-31T04:27:32.363908
+129,Ayari,Yasin,Ayari,Brighton,5,3,5.2,52,1.3,532,3839,a,2026-12-31T04:27:32.363908
+130,Wieffer,Mats,Wieffer,Brighton,5,2,4.8,48,0.1,77,89,a,2026-12-31T04:27:32.363908
+134,Oriola,Nehemiah,Oriola,Brighton,5,3,4.2,42,0.2,101,152,a,2026-12-31T04:27:32.363908
+138,Kostoulas,Charalampos,Kostoulas,Brighton,5,4,5.4,54,5.6,25522,5977,a,2026-12-31T04:27:32.363908
+328,Struijk,Pascal,Struijk,Brighton,5,2,4.9,49,0.2,927,220,a,2026-12-31T04:27:32.363908
+504,Vuskovic,Luka,Vušković,Brighton,5,2,5.7,57,15.6,31722,13914,a,2026-12-31T04:27:32.363908
+594,David,Promise,David,Brighton,5,4,5.9,59,0.2,237,327,a,2026-12-31T04:27:32.363908
+600,Osman,Ibrahim,Osman,Brighton,5,3,4.9,49,0.0,19,18,a,2026-12-31T04:27:32.363908
+614,Hadjam,Jaouen,Hadjam,Brighton,5,2,4.5,45,0.0,259,27,a,2026-12-31T04:27:32.363908
+639,Andrés,José María,Andrés Baixauli,Brighton,5,3,5.5,55,0.1,103,103,a,2026-12-31T04:27:32.363908
+652,Azeez,Femi,Azeez,Brighton,5,3,5.5,55,0.0,8,10,a,2026-12-31T04:27:32.363908
+658,Ibrahim,Younes,Ibrahim,Brighton,5,3,4.5,45,0.0,47,55,a,2026-12-31T04:27:32.363908
+28,Martinez,Emiliano,Martínez Romero,Chelsea,6,1,4.9,49,3.3,2207,2444,a,2026-12-31T04:27:32.363908
+40,Rogers,Morgan,Rogers,Chelsea,6,3,8.1,81,44.2,76277,26295,a,2026-12-31T04:27:32.363908
+101,Henderson,Jordan,Henderson,Chelsea,6,3,4.9,49,0.7,156,1181,a,2026-12-31T04:27:32.363908
+144,Gusto,Malo,Gusto,Chelsea,6,2,4.7,47,0.9,10080,543,a,2026-12-31T04:27:32.363908
+145,Fofana,Wesley,Fofana,Chelsea,6,2,5.0,50,0.2,221,348,a,2026-12-31T04:27:32.363908
+149,Colwill,Levi,Samuels Colwill,Chelsea,6,2,4.8,48,0.8,2098,799,a,2026-12-31T04:27:32.363908
+151,Acheampong,Josh,Acheampong,Chelsea,6,2,4.5,45,0.7,1000,1992,a,2026-12-31T04:27:32.363908
+154,Palmer,Cole,Palmer,Chelsea,6,3,9.5,95,16.6,6602,43225,a,2026-12-31T04:27:32.363908
+156,Neto,Pedro,Lomba Neto,Chelsea,6,3,6.6,66,5.8,5385,31572,a,2026-12-31T04:27:32.363908
+157,Estêvão,Estêvão,Almeida de Oliveira Gonçalves,Chelsea,6,3,6.3,63,0.9,589,4278,a,2026-12-31T04:27:32.363908
+158,Gittens,Jamie,Bynoe-Gittens,Chelsea,6,3,5.8,58,0.0,34,11,a,2026-12-31T04:27:32.363908
+159,Caicedo,Moisés,Caicedo Corozo,Chelsea,6,3,5.3,53,1.6,16511,1549,a,2026-12-31T04:27:32.363908
+161,Lavia,Roméo,Lavia,Chelsea,6,3,5.0,50,0.2,239,295,a,2026-12-31T04:27:32.363908
+164,Quenda,Geovany,Quenda,Chelsea,6,3,5.2,52,0.0,10,28,a,2026-12-31T04:27:32.363908
+165,João Pedro,João Pedro,Junqueira de Jesus,Chelsea,6,4,7.8,78,37.3,218720,11911,a,2026-12-31T04:27:32.363908
+169,Mheuka,Shumaira,Mheuka,Chelsea,6,4,4.5,45,0.4,176,366,a,2026-12-31T04:27:32.363908
+200,Lacroix,Maxence,Lacroix,Chelsea,6,2,5.8,58,3.8,1636,1134,a,2026-12-31T04:27:32.363908
+560,Penders,Mike,Penders,Chelsea,6,1,4.4,44,0.2,86,410,a,2026-12-31T04:27:32.363908
+568,Barco,Valentín,Barco,Chelsea,6,3,5.3,53,0.1,15,46,a,2026-12-31T04:27:32.363908
+583,Chavarria,Pep,Chavarría,Chelsea,6,2,4.9,49,0.3,731,390,a,2026-12-31T04:27:32.363908
+662,Nicoll-Jazuli,Mahdi,Nicoll-Jazuli,Chelsea,6,3,4.5,45,0.0,11,19,a,2026-12-31T04:27:32.363908
+669,Sharman-Lowe,Teddy,Sharman-Lowe,Chelsea,6,1,3.9,39,0.1,90,106,a,2026-12-31T04:27:32.363908
+670,Subuloye,Olutayo,Subuloye,Chelsea,6,2,4.0,40,0.0,22,17,a,2026-12-31T04:27:32.363908
+690,Watson,Reggie,Watson,Chelsea,6,3,4.5,45,0.0,30,6,a,2026-12-31T04:27:32.363908
+693,Ezenwata,Chizaram,Ezenwata,Chelsea,6,4,4.5,45,0.0,273,11,a,2026-12-31T04:27:32.363908
+91,Pinnock,Ethan,Pinnock,Coventry City,7,2,4.5,45,0.1,94,182,a,2026-12-31T04:27:32.363908
+110,Rushworth,Carl,Rushworth,Coventry City,7,1,4.4,44,0.8,1324,945,a,2026-12-31T04:27:32.363908
+172,Wilson,Ben,Wilson,Coventry City,7,1,4.3,43,0.3,74,97,a,2026-12-31T04:27:32.363908
+173,Thomas,Bobby,Thomas,Coventry City,7,2,3.9,39,5.8,2252,5221,a,2026-12-31T04:27:32.363908
+175,van Ewijk,Milan,van Ewijk,Coventry City,7,2,3.8,38,6.0,9020,4493,a,2026-12-31T04:27:32.363908
+176,Dasilva,Jay,Dasilva,Coventry City,7,2,4.0,40,1.0,136,1234,a,2026-12-31T04:27:32.363908
+177,Kesler-Hayden,Kaine,Kesler-Hayden,Coventry City,7,2,3.9,39,0.0,14,41,a,2026-12-31T04:27:32.363908
+178,Bidwell,Jake,Bidwell,Coventry City,7,2,3.9,39,0.1,34,39,a,2026-12-31T04:27:32.363908
+179,Latibeaudiere,Joel,Latibeaudiere,Coventry City,7,2,3.9,39,0.0,19,24,a,2026-12-31T04:27:32.363908
+182,Amenda,Aurèle,Amenda,Coventry City,7,2,3.8,38,0.4,853,254,a,2026-12-31T04:27:32.363908
+183,Rudoni,Jack,Rudoni,Coventry City,7,3,5.0,50,3.2,9578,8195,a,2026-12-31T04:27:32.363908
+184,Grimes,Matt,Grimes,Coventry City,7,3,4.7,47,0.1,55,85,a,2026-12-31T04:27:32.363908
+185,Sakamoto,Tatsuhiro,Sakamoto,Coventry City,7,3,4.8,48,0.1,170,255,a,2026-12-31T04:27:32.363908
+186,Mason-Clark,Ephron,Mason-Clark,Coventry City,7,3,5.2,52,0.1,16,24,a,2026-12-31T04:27:32.363908
+188,Torp,Victor,Torp,Coventry City,7,3,5.2,52,0.1,44,75,a,2026-12-31T04:27:32.363908
+189,Shepherd,George,Shepherd,Coventry City,7,3,4.2,42,0.2,220,306,a,2026-12-31T04:27:32.363908
+190,Tchaouna,Loum,Tchaouna,Coventry City,7,3,5.2,52,0.1,11,16,a,2026-12-31T04:27:32.363908
+194,Thomas-Asante,Brandon,Thomas-Asante,Coventry City,7,4,5.0,50,1.0,2664,2889,a,2026-12-31T04:27:32.363908
+195,Simms,Ellis,Simms,Coventry City,7,4,4.7,47,0.5,696,762,a,2026-12-31T04:27:32.363908
+575,Yirenkyi,Caleb,Yirenkyi,Coventry City,7,3,4.6,46,0.1,16,98,a,2026-12-31T04:27:32.363908
+584,Hamer,Gustavo,Hamer,Coventry City,7,3,5.2,52,0.1,25,38,a,2026-12-31T04:27:32.363908
+599,Cherif,Sidiki,Cherif,Coventry City,7,4,5.0,50,0.3,125,472,a,2026-12-31T04:27:32.363908
+623,Bentley,Dan,Bentley,Coventry City,7,1,3.9,39,0.8,272,449,a,2026-12-31T04:27:32.363908
+655,Gboho,Yann,Gboho,Coventry City,7,3,5.5,55,0.0,14,23,a,2026-12-31T04:27:32.363908
+656,Mfuni,Stephen,Mfuni,Coventry City,7,2,4.0,40,0.2,207,332,a,2026-12-31T04:27:32.363908
+42,Guessand,Evann,Guessand,Crystal Palace,8,3,5.3,53,0.0,15,22,a,2026-12-31T04:27:32.363908
+153,Disasi,Axel,Disasi,Crystal Palace,8,2,4.4,44,0.1,523,212,a,2026-12-31T04:27:32.363908
+198,Henderson,Dean,Henderson,Crystal Palace,8,1,4.9,49,1.0,440,549,a,2026-12-31T04:27:32.363908
+199,Benitez,Walter,Benítez,Crystal Palace,8,1,4.4,44,0.1,53,88,a,2026-12-31T04:27:32.363908
+202,Richards,Chris,Richards,Crystal Palace,8,2,4.8,48,0.5,216,399,a,2026-12-31T04:27:32.363908
+203,Canvot,Jaydee,Canvot,Crystal Palace,8,2,4.7,47,0.1,50,88,a,2026-12-31T04:27:32.363908
+204,Mitchell,Tyrick,Mitchell,Crystal Palace,8,2,4.2,42,2.4,342,2015,a,2026-12-31T04:27:32.363908
+207,Mingueza,Oscar,Mingueza,Crystal Palace,8,2,4.2,42,0.0,36,55,a,2026-12-31T04:27:32.363908
+210,Wharton,Adam,Wharton,Crystal Palace,8,3,5.2,52,0.5,199,476,a,2026-12-31T04:27:32.363908
+211,Yeremy,Yéremy,Pino Santos,Crystal Palace,8,3,5.5,55,0.5,1423,2015,a,2026-12-31T04:27:32.363908
+212,Hughes,Will,Hughes,Crystal Palace,8,3,4.1,41,4.7,9549,4569,a,2026-12-31T04:27:32.363908
+213,Lerma,Jefferson,Lerma Solís,Crystal Palace,8,3,4.8,48,0.1,32,92,a,2026-12-31T04:27:32.363908
+221,Drakes-Thomas,Joél,Drakes-Thomas,Crystal Palace,8,3,4.3,43,0.1,26,53,a,2026-12-31T04:27:32.363908
+222,Strand Larsen,Jørgen,Strand Larsen,Crystal Palace,8,4,5.8,58,0.4,423,553,a,2026-12-31T04:27:32.363908
+224,Nketiah,Eddie,Nketiah,Crystal Palace,8,4,5.2,52,0.3,282,331,a,2026-12-31T04:27:32.363908
+241,McNeil,Dwight,McNeil,Crystal Palace,8,3,5.2,52,0.1,24,33,a,2026-12-31T04:27:32.363908
+555,Matthews,Remi,Matthews,Crystal Palace,8,1,3.9,39,1.4,143,571,a,2026-12-31T04:27:32.363908
+577,Tomiyasu,Takehiro,Tomiyasu,Crystal Palace,8,2,4.3,43,0.2,14,46,a,2026-12-31T04:27:32.363908
+588,Khalaili,Anan,Khalaili,Crystal Palace,8,2,4.9,49,0.2,79,137,a,2026-12-31T04:27:32.363908
+595,Gozo,Zavier,Gozo,Crystal Palace,8,3,4.8,48,0.0,10,14,a,2026-12-31T04:27:32.363908
+647,Osorio,Darío,Osorio,Crystal Palace,8,3,5.4,54,0.2,1454,1301,a,2026-12-31T04:27:32.363908
+686,Benetton,Lucca,Benetton,Crystal Palace,8,1,4.0,40,0.0,65,8,a,2026-12-31T04:27:32.363908
+691,Benamar,Dean,Benamar,Crystal Palace,8,2,4.0,40,0.0,49,7,a,2026-12-31T04:27:32.363908
+209,Johnson,Brennan,Johnson,Everton,9,3,5.7,57,0.1,48,57,a,2026-12-31T04:27:32.363908
+226,Pickford,Jordan,Pickford,Everton,9,1,5.4,54,7.2,1529,5649,a,2026-12-31T04:27:32.363908
+227,Travers,Mark,Travers,Everton,9,1,5.0,50,0.0,50,53,a,2026-12-31T04:27:32.363908
+228,King,Tom,King,Everton,9,1,4.4,44,0.0,14,17,a,2026-12-31T04:27:32.363908
+229,Tarkowski,James,Tarkowski,Everton,9,2,6.1,61,10.4,7957,6530,a,2026-12-31T04:27:32.363908
+230,Branthwaite,Jarrad,Branthwaite,Everton,9,2,5.5,55,2.3,2924,2437,a,2026-12-31T04:27:32.363908
+231,Keane,Michael,Keane,Everton,9,2,4.6,46,0.5,97,391,a,2026-12-31T04:27:32.363908
+232,O'Brien,Jake,O'Brien,Everton,9,2,4.8,48,0.3,329,187,a,2026-12-31T04:27:32.363908
+233,Mykolenko,Vitalii,Mykolenko,Everton,9,2,4.4,44,1.9,1537,2563,a,2026-12-31T04:27:32.363908
+236,Dewsbury-Hall,Kiernan,Dewsbury-Hall,Everton,9,3,6.6,66,5.3,2502,20799,a,2026-12-31T04:27:32.363908
+238,Grealish,Jack,Grealish,Everton,9,3,6.5,65,0.3,110,331,a,2026-12-31T04:27:32.363908
+239,Garner,James,Garner,Everton,9,3,6.0,60,0.2,295,262,a,2026-12-31T04:27:32.363908
+242,George,Tyrique,George,Everton,9,3,5.4,54,0.3,257,325,a,2026-12-31T04:27:32.363908
+243,Alcaraz,Carlos,Alcaraz Durán,Everton,9,3,4.7,47,0.1,143,43,a,2026-12-31T04:27:32.363908
+244,Armstrong,Harrison,Armstrong,Everton,9,3,5.0,50,0.2,113,210,a,2026-12-31T04:27:32.363908
+245,Dibling,Tyler,Dibling,Everton,9,3,5.3,53,0.0,14,61,a,2026-12-31T04:27:32.363908
+246,Röhl,Merlin,Röhl,Everton,9,3,4.9,49,0.0,20,38,a,2026-12-31T04:27:32.363908
+247,Hackney,Hayden,Hackney,Everton,9,3,5.2,52,0.1,26,76,a,2026-12-31T04:27:32.363908
+249,Barry,Thierno,Barry,Everton,9,4,5.6,56,9.2,5432,52944,a,2026-12-31T04:27:32.363908
+649,Maitland-Niles,Ainsley,Maitland-Niles,Everton,9,2,4.3,43,0.8,36,748,a,2026-12-31T04:27:32.363908
+654,Graham,Braiden,Graham,Everton,9,3,4.3,43,0.1,40,73,a,2026-12-31T04:27:32.363908
+676,G. Pickford,George,Pickford,Everton,9,1,4.0,40,0.1,1158,290,a,2026-12-31T04:27:32.363908
+250,Leno,Bernd,Leno,Fulham,10,1,4.5,45,3.6,912,3143,a,2026-12-31T04:27:32.363908
+253,Andersen,Joachim,Andersen,Fulham,10,2,5.0,50,0.1,138,119,a,2026-12-31T04:27:32.363908
+254,Robinson,Antonee,Robinson,Fulham,10,2,4.3,43,0.9,239,912,a,2026-12-31T04:27:32.363908
+255,J.Cuenca,Jorge,Cuenca Barreno,Fulham,10,2,4.4,44,0.0,11,22,a,2026-12-31T04:27:32.363908
+256,Tete,Kenny,Tete,Fulham,10,2,4.4,44,0.2,38,116,a,2026-12-31T04:27:32.363908
+257,Bassey,Calvin,Bassey,Fulham,10,2,4.5,45,0.9,1060,722,a,2026-12-31T04:27:32.363908
+258,Castagne,Timothy,Castagne,Fulham,10,2,4.4,44,0.8,196,1085,a,2026-12-31T04:27:32.363908
+261,Iwobi,Alex,Iwobi,Fulham,10,3,5.4,54,0.9,285,1424,a,2026-12-31T04:27:32.363908
+262,Smith Rowe,Emile,Smith Rowe,Fulham,10,3,5.2,52,0.1,26,43,a,2026-12-31T04:27:32.363908
+263,Kevin,Kevin,Santos Lopes de Macedo,Fulham,10,3,5.1,51,0.0,13,30,a,2026-12-31T04:27:32.363908
+265,Berge,Sander,Berge,Fulham,10,3,4.8,48,0.2,117,250,a,2026-12-31T04:27:32.363908
+266,Cairney,Tom,Cairney,Fulham,10,3,4.9,49,0.0,26,5,a,2026-12-31T04:27:32.363908
+270,Reed,Harrison,Reed,Fulham,10,3,4.2,42,0.9,562,1061,a,2026-12-31T04:27:32.363908
+271,Muniz,Rodrigo,Muniz Carvalho,Fulham,10,4,5.3,53,0.9,572,3307,a,2026-12-31T04:27:32.363908
+272,Kusi-Asare,Jonah,Kusi-Asare,Fulham,10,4,4.2,42,3.6,3186,5183,a,2026-12-31T04:27:32.363908
+569,Gonzalo,Gonzalo,García,Fulham,10,4,5.5,55,2.0,189,1586,a,2026-12-31T04:27:32.363908
+570,Palacios,César,Palacios,Fulham,10,3,5.1,51,0.1,8,50,a,2026-12-31T04:27:32.363908
+580,Charles,Shea,Charles,Fulham,10,3,4.9,49,0.1,66,87,a,2026-12-31T04:27:32.363908
+626,Zepa,Macaulay,Zepa,Fulham,10,3,4.3,43,0.3,68,258,a,2026-12-31T04:27:32.363908
+635,Larsson,Hugo,Larsson,Fulham,10,3,5.0,50,0.0,9,8,a,2026-12-31T04:27:32.363908
+636,Ángel,Manuel Ángel,Morán Ibáñez,Fulham,10,3,5.0,50,0.0,4,4,a,2026-12-31T04:27:32.363908
+650,Affengruber,David,Affengruber,Fulham,10,2,4.2,42,0.3,208,531,a,2026-12-31T04:27:32.363908
+674,Kaiser,Dino,Kaiser,Fulham,10,1,4.0,40,0.0,50,20,a,2026-12-31T04:27:32.363908
+680,Casey,Dan,Casey,Fulham,10,3,4.5,45,0.0,59,27,a,2026-12-31T04:27:32.363908
+273,Phillips,Dillon,Phillips,Hull City,11,1,3.9,39,1.1,192,537,a,2026-12-31T04:27:32.363908
+274,Butland,Jack,Butland,Hull City,11,1,4.4,44,0.1,40,42,a,2026-12-31T04:27:32.363908
+277,Egan,John,Egan,Hull City,11,2,3.9,39,5.4,11188,4155,a,2026-12-31T04:27:32.363908
+278,Hughes,Charlie,Hughes,Hull City,11,2,3.9,39,0.1,120,94,a,2026-12-31T04:27:32.363908
+279,Ajayi,Semi,Ajayi,Hull City,11,2,4.2,42,12.6,13055,17178,a,2026-12-31T04:27:32.363908
+282,Giles,Ryan,Giles,Hull City,11,2,4.0,40,1.5,827,1445,a,2026-12-31T04:27:32.363908
+284,McCarthy,Cathal,McCarthy,Hull City,11,2,4.0,40,0.1,80,96,a,2026-12-31T04:27:32.363908
+285,McNair,Paddy,McNair,Hull City,11,2,3.9,39,0.1,73,87,a,2026-12-31T04:27:32.363908
+286,Belloumi,Mohamed,Belloumi,Hull City,11,3,5.0,50,6.0,4016,18841,a,2026-12-31T04:27:32.363908
+288,Dowell,Kieran,Dowell,Hull City,11,3,4.2,42,0.2,394,351,a,2026-12-31T04:27:32.363908
+289,Crooks,Matt,Crooks,Hull City,11,3,4.3,43,0.6,2597,883,a,2026-12-31T04:27:32.363908
+290,Slater,Regan,Slater,Hull City,11,3,4.5,45,3.6,4088,5810,a,2026-12-31T04:27:32.363908
+292,Ömür,Abdülkadir,Ömür,Hull City,11,3,4.8,48,0.0,11,19,a,2026-12-31T04:27:32.363908
+294,Zambrano,Óscar,Zambrano,Hull City,11,3,4.4,44,0.1,55,80,a,2026-12-31T04:27:32.363908
+340,Gelhardt,Joe,Gelhardt,Hull City,11,3,5.0,50,0.0,18,15,a,2026-12-31T04:27:32.363908
+572,Tzolakis,Konstantinos,Tzolakis,Hull City,11,1,4.8,48,15.4,11222,12548,a,2026-12-31T04:27:32.363908
+574,Hjertø-Dahl,Jens,Hjertø-Dahl,Hull City,11,3,4.7,47,0.0,16,30,a,2026-12-31T04:27:32.363908
+585,Herrington,Lucas,Herrington,Hull City,11,2,3.9,39,0.5,94,282,a,2026-12-31T04:27:32.363908
+589,Gourna-Douath,Lucas,Gourna-Douath,Hull City,11,3,4.9,49,0.0,75,54,a,2026-12-31T04:27:32.363908
+617,Cho,Mohamed-Ali,Cho,Hull City,11,3,5.0,50,0.0,15,17,a,2026-12-31T04:27:32.363908
+632,Ansah,Ilyas,Ansah,Hull City,11,4,4.9,49,0.1,610,348,a,2026-12-31T04:27:32.363908
+637,Vaz,Robinio,Vaz,Hull City,11,4,5.0,50,0.1,112,157,a,2026-12-31T04:27:32.363908
+638,Norton-Cuffy,Brooke,Norton-Cuffy,Hull City,11,2,3.9,39,0.3,224,327,a,2026-12-31T04:27:32.363908
+642,Thomas,Sorba,Thomas,Hull City,11,3,5.5,55,0.1,176,326,a,2026-12-31T04:27:32.363908
+645,Mouzakitis,Christos,Mouzakitis,Hull City,11,3,5.0,50,0.0,12,10,a,2026-12-31T04:27:32.363908
+692,Robinson,Ben,Robinson,Hull City,11,2,4.0,40,0.0,60,4,a,2026-12-31T04:27:32.363908
+259,Diop,Issa,Diop,Ipswich Town,12,2,3.8,38,8.0,5266,5982,a,2026-12-31T04:27:32.363908
+300,Walton,Christian,Walton,Ipswich Town,12,1,4.4,44,0.5,526,318,a,2026-12-31T04:27:32.363908
+301,Palmer,Alex,Palmer,Ipswich Town,12,1,3.8,38,3.1,9305,1865,a,2026-12-31T04:27:32.363908
+302,Button,David,Button,Ipswich Town,12,1,3.9,39,0.5,89,245,a,2026-12-31T04:27:32.363908
+303,Kipré,Cédric,Kipré,Ipswich Town,12,2,3.8,38,0.7,482,610,a,2026-12-31T04:27:32.363908
+304,O'Shea,Dara,O'Shea,Ipswich Town,12,2,3.8,38,2.2,1118,2454,a,2026-12-31T04:27:32.363908
+305,Davis,Leif,Davis,Ipswich Town,12,2,3.9,39,4.7,864,5613,a,2026-12-31T04:27:32.363908
+306,Greaves,Jacob,Greaves,Ipswich Town,12,2,3.8,38,1.1,868,1088,a,2026-12-31T04:27:32.363908
+309,Núñez,Marcelino,Núñez,Ipswich Town,12,3,4.7,47,0.1,26,42,a,2026-12-31T04:27:32.363908
+310,Matusiwa,Azor,Matusiwa,Ipswich Town,12,3,4.9,49,0.0,16,6,a,2026-12-31T04:27:32.363908
+312,Taylor,Jack,Taylor,Ipswich Town,12,3,4.4,44,0.0,49,55,a,2026-12-31T04:27:32.363908
+313,Clarke,Jack,Clarke,Ipswich Town,12,3,5.1,51,0.1,17,79,a,2026-12-31T04:27:32.363908
+315,Fatawu,Abdul,Fatawu,Ipswich Town,12,3,5.3,53,0.1,24,74,a,2026-12-31T04:27:32.363908
+316,Emersonn,Emersonn,Correia da Silva,Ipswich Town,12,4,5.2,52,2.0,272,1878,a,2026-12-31T04:27:32.363908
+318,Philogene,Jaden,Philogene,Ipswich Town,12,3,5.3,53,0.1,10,11,a,2026-12-31T04:27:32.363908
+320,Akpom,Chuba,Akpom,Ipswich Town,12,4,4.9,49,0.6,275,589,a,2026-12-31T04:27:32.363908
+321,Walle Egeli,Sindre,Walle Egeli,Ipswich Town,12,4,4.2,42,2.0,3571,2595,a,2026-12-31T04:27:32.363908
+323,McAteer,Kasey,McAteer,Ipswich Town,12,3,4.2,42,0.8,556,1106,a,2026-12-31T04:27:32.363908
+324,Mehmeti,Anis,Mehmeti,Ipswich Town,12,3,4.7,47,0.0,7,9,a,2026-12-31T04:27:32.363908
+562,Maeda,Daizen,Maeda,Ipswich Town,12,3,5.1,51,0.1,17,89,a,2026-12-31T04:27:32.363908
+564,Scherpen,Kjell,Scherpen,Ipswich Town,12,1,4.3,43,0.4,220,222,a,2026-12-31T04:27:32.363908
+571,Florentino,Florentino Ibrain,Morris Luís,Ipswich Town,12,3,4.8,48,0.1,106,118,a,2026-12-31T04:27:32.363908
+591,Enciso,Julio,Enciso,Ipswich Town,12,3,5.5,55,0.7,261,2287,a,2026-12-31T04:27:32.363908
+592,Ouattara,Abdoul,Ouattara,Ipswich Town,12,2,4.0,40,1.0,689,636,a,2026-12-31T04:27:32.363908
+640,Flemming,Zian,Flemming,Ipswich Town,12,4,5.4,54,0.1,86,158,a,2026-12-31T04:27:32.363908
+260,Wilson,Harry,Wilson,Leeds,13,3,6.1,61,1.0,578,829,a,2026-12-31T04:27:32.363908
+327,Bijol,Jaka,Bijol,Leeds,13,2,4.8,48,0.4,180,372,a,2026-12-31T04:27:32.363908
+329,Rodon,Joe,Rodon,Leeds,13,2,4.2,42,0.4,418,126,a,2026-12-31T04:27:32.363908
+330,Bogle,Jayden,Bogle,Leeds,13,2,4.9,49,13.0,33453,5151,a,2026-12-31T04:27:32.363908
+331,Gudmundsson,Gabriel,Gudmundsson,Leeds,13,2,4.5,45,0.2,393,355,a,2026-12-31T04:27:32.363908
+332,Justin,James,Justin,Leeds,13,2,4.6,46,3.5,25595,1391,a,2026-12-31T04:27:32.363908
+334,Muharemović,Tarik,Muharemović,Leeds,13,2,5.5,55,17.1,68602,7092,a,2026-12-31T04:27:32.363908
+335,Stach,Anton,Stach,Leeds,13,3,5.9,59,1.3,4547,548,a,2026-12-31T04:27:32.363908
+336,Okafor,Noah,Okafor,Leeds,13,3,5.6,56,0.5,1122,1497,a,2026-12-31T04:27:32.363908
+338,Ampadu,Ethan,Ampadu,Leeds,13,3,5.3,53,0.6,741,827,a,2026-12-31T04:27:32.363908
+339,Longstaff,Sean,Longstaff,Leeds,13,3,4.8,48,0.3,3766,634,a,2026-12-31T04:27:32.363908
+343,James,Daniel,James,Leeds,13,3,4.9,49,0.1,134,103,a,2026-12-31T04:27:32.363908
+344,Gruev,Ilia,Gruev,Leeds,13,3,5.0,50,0.0,27,10,a,2026-12-31T04:27:32.363908
+345,Tanaka,Tanaka,Ao,Leeds,13,3,4.9,49,0.3,361,487,a,2026-12-31T04:27:32.363908
+346,Calvert-Lewin,Dominic,Calvert-Lewin,Leeds,13,4,6.6,66,31.9,91165,26025,a,2026-12-31T04:27:32.363908
+347,Nmecha,Lukas,Nmecha,Leeds,13,4,5.2,52,0.3,283,405,a,2026-12-31T04:27:32.363908
+385,Trafford,James,Trafford,Leeds,13,1,5.3,53,11.9,26951,5077,a,2026-12-31T04:27:32.363908
+598,Elvedi,Nico,Elvedi,Leeds,13,2,4.5,45,1.5,41354,988,a,2026-12-31T04:27:32.363908
+603,Lienou,Jayden,Lienou,Leeds,13,2,3.9,39,0.1,74,52,a,2026-12-31T04:27:32.363908
+604,Cresswell,Alfie,Cresswell,Leeds,13,3,4.4,44,0.1,69,121,a,2026-12-31T04:27:32.363908
+625,Cairns,Alex,Cairns,Leeds,13,1,3.9,39,0.2,74,128,a,2026-12-31T04:27:32.363908
+629,Zetterer,Michael,Zetterer,Leeds,13,1,4.0,40,0.6,126,440,a,2026-12-31T04:27:32.363908
+641,Bard,Melvin,Bard,Leeds,13,2,4.5,45,0.0,49,54,a,2026-12-31T04:27:32.363908
+648,Bahoya,Jean-Mattéo,Bahoya,Leeds,13,3,4.7,47,0.0,26,16,a,2026-12-31T04:27:32.363908
+687,Mills,Callum,Mills,Leeds,13,3,4.5,45,0.0,20,9,a,2026-12-31T04:27:32.363908
+350,A.Becker,Alisson,Becker,Liverpool,14,1,5.5,55,4.9,9301,3050,a,2026-12-31T04:27:32.363908
+351,Mamardashvili,Giorgi,Mamardashvili,Liverpool,14,1,4.8,48,0.1,44,72,a,2026-12-31T04:27:32.363908
+352,Woodman,Freddie,Woodman,Liverpool,14,1,3.9,39,0.8,134,441,a,2026-12-31T04:27:32.363908
+355,Davies,Harvey,Davies,Liverpool,14,1,3.9,39,0.1,50,73,a,2026-12-31T04:27:32.363908
+357,Frimpong,Jeremie,Frimpong,Liverpool,14,2,5.1,51,1.1,1278,426,a,2026-12-31T04:27:32.363908
+358,Kerkez,Milos,Kerkez,Liverpool,14,2,5.2,52,1.5,700,2913,a,2026-12-31T04:27:32.363908
+359,Gomez,Joe,Gomez,Liverpool,14,2,4.9,49,0.1,415,129,a,2026-12-31T04:27:32.363908
+361,Lucky,Wellity,Lucky,Liverpool,14,2,3.9,39,0.1,50,62,a,2026-12-31T04:27:32.363908
+362,Jacquet,Jeremy,Jacquet,Liverpool,14,2,5.3,53,10.3,61548,7019,a,2026-12-31T04:27:32.363908
+363,Leoni,Giovanni,Leoni,Liverpool,14,2,3.9,39,0.0,236,37,a,2026-12-31T04:27:32.363908
+364,Tsimikas,Kostas,Tsimikas,Liverpool,14,2,4.8,48,0.1,348,54,a,2026-12-31T04:27:32.363908
+366,Wirtz,Florian,Wirtz,Liverpool,14,3,8.0,80,36.0,119673,24993,a,2026-12-31T04:27:32.363908
+368,Szoboszlai,Dominik,Szoboszlai,Liverpool,14,3,6.9,69,16.7,45319,8314,a,2026-12-31T04:27:32.363908
+369,Ngumoha,Rio,Ngumoha,Liverpool,14,3,5.7,57,0.7,2901,1611,a,2026-12-31T04:27:32.363908
+370,Chiesa,Federico,Chiesa,Liverpool,14,3,5.3,53,0.0,219,24,a,2026-12-31T04:27:32.363908
+372,Mac Allister,Alexis,Mac Allister,Liverpool,14,3,5.4,54,1.3,9343,836,a,2026-12-31T04:27:32.363908
+375,Nyoni,Trey,Nyoni,Liverpool,14,3,4.8,48,0.2,7068,341,a,2026-12-31T04:27:32.363908
+378,McConnell,James,McConnell,Liverpool,14,3,4.3,43,0.2,66,163,a,2026-12-31T04:27:32.363908
+379,Isak,Alexander,Isak,Liverpool,14,4,9.1,91,17.8,19557,55972,a,2026-12-31T04:27:32.363908
+381,Koumas,Lewis,Koumas,Liverpool,14,3,4.8,48,0.0,91,41,a,2026-12-31T04:27:32.363908
+382,Danns,Jayden,Danns,Liverpool,14,4,4.5,45,0.2,101,192,a,2026-12-31T04:27:32.363908
+579,Araujo,Ronald,Araujo,Liverpool,14,2,5.5,55,4.6,14307,3500,a,2026-12-31T04:27:32.363908
+678,Chambers,Luke,Chambers,Liverpool,14,2,4.0,40,0.0,23,14,a,2026-12-31T04:27:32.363908
+682,Ndiaye,Talla,Ndiaye,Liverpool,14,2,4.0,40,0.0,112,52,a,2026-12-31T04:27:32.363908
+688,Wright,Will,Wright,Liverpool,14,4,4.5,45,0.0,222,65,a,2026-12-31T04:27:32.363908
+155,Enzo,Enzo,Fernández,Man City,15,3,6.8,68,3.8,1757,16594,a,2026-12-31T04:27:32.363908
+237,Ndiaye,Iliman,Ndiaye,Man City,15,3,5.6,56,3.9,989,9757,a,2026-12-31T04:27:32.363908
+384,Donnarumma,Gianluigi,Donnarumma,Man City,15,1,5.3,53,5.8,489,12223,a,2026-12-31T04:27:32.363908
+386,Bettinelli,Marcus,Bettinelli,Man City,15,1,4.4,44,0.0,36,16,a,2026-12-31T04:27:32.363908
+387,O'Reilly,Nico,O'Reilly,Man City,15,2,6.1,61,7.2,2771,3006,a,2026-12-31T04:27:32.363908
+388,Guéhi,Marc,Guéhi,Man City,15,2,5.8,58,10.9,7648,4298,a,2026-12-31T04:27:32.363908
+389,Matheus N.,Matheus,Nunes,Man City,15,2,5.9,59,0.9,329,393,a,2026-12-31T04:27:32.363908
+390,Rúben,Rúben,dos Santos Gato Alves Dias,Man City,15,2,5.4,54,1.6,1167,675,a,2026-12-31T04:27:32.363908
+391,Gvardiol,Joško,Gvardiol,Man City,15,2,5.5,55,17.7,10635,28003,a,2026-12-31T04:27:32.363908
+392,Aït-Nouri,Rayan,Aït-Nouri,Man City,15,2,5.1,51,0.3,73,137,a,2026-12-31T04:27:32.363908
+393,Khusanov,Abdukodir,Khusanov,Man City,15,2,5.3,53,1.2,644,1010,a,2026-12-31T04:27:32.363908
+395,Lewis,Rico,Lewis,Man City,15,2,4.2,42,0.2,83,129,a,2026-12-31T04:27:32.363908
+396,Vitor Reis,Vitor,de Oliveira Nunes dos Reis,Man City,15,2,4.4,44,0.0,9,15,a,2026-12-31T04:27:32.363908
+397,Semenyo,Antoine,Semenyo,Man City,15,3,8.1,81,5.1,1160,3487,a,2026-12-31T04:27:32.363908
+398,Foden,Phil,Foden,Man City,15,3,6.7,67,1.4,89,981,a,2026-12-31T04:27:32.363908
+399,Cherki,Rayan,Cherki,Man City,15,3,7.4,74,16.5,1473,25290,a,2026-12-31T04:27:32.363908
+400,Doku,Jérémy,Doku,Man City,15,3,7.4,74,3.1,4488,10188,a,2026-12-31T04:27:32.363908
+411,Haaland,Erling,Haaland,Man City,15,4,15.9,159,79.2,8893,17404,a,2026-12-31T04:27:32.363908
+481,Anderson,Elliot,Anderson,Man City,15,3,6.2,62,3.6,3350,4419,a,2026-12-31T04:27:32.363908
+587,Rulli,Gerónimo,Rulli,Man City,15,1,4.9,49,0.1,2603,132,a,2026-12-31T04:27:32.363908
+616,Bouaddi,Ayyoub,Bouaddi,Man City,15,3,5.5,55,0.3,676,635,a,2026-12-31T04:27:32.363908
+621,McAidoo,Ryan,McAidoo,Man City,15,3,4.3,43,0.1,48,112,a,2026-12-31T04:27:32.363908
+622,Braithwaite,Kaden,Braithwaite,Man City,15,2,3.9,39,0.2,79,150,a,2026-12-31T04:27:32.363908
+628,Allan,Allan,Andrade Elias,Man City,15,3,6.0,60,0.0,18,30,a,2026-12-31T04:27:32.363908
+653,Samba,Floyd,Samba,Man City,15,3,4.4,44,0.0,29,57,a,2026-12-31T04:27:32.363908
+43,Tielemans,Youri,Tielemans,Man Utd,16,3,5.5,55,1.1,959,856,a,2026-12-31T04:27:32.363908
+325,Darlow,Karl,Darlow,Man Utd,16,1,4.4,44,0.0,14,22,a,2026-12-31T04:27:32.363908
+412,Lammens,Senne,Lammens,Man Utd,16,1,4.7,47,5.8,2096,3376,a,2026-12-31T04:27:32.363908
+414,Heaton,Tom,Heaton,Man Utd,16,1,4.0,40,0.1,117,66,a,2026-12-31T04:27:32.363908
+415,Dorgu,Patrick,Dorgu,Man Utd,16,3,5.7,57,0.3,353,261,a,2026-12-31T04:27:32.363908
+417,Dalot,Diogo,Dalot Teixeira,Man Utd,16,2,4.6,46,1.1,401,1133,a,2026-12-31T04:27:32.363908
+418,Maguire,Harry,Maguire,Man Utd,16,2,4.5,45,3.9,3901,1629,a,2026-12-31T04:27:32.363908
+421,Heaven,Ayden,Heaven,Man Utd,16,2,4.2,42,0.2,56,155,a,2026-12-31T04:27:32.363908
+422,Mazraoui,Noussair,Mazraoui,Man Utd,16,2,4.3,43,0.4,1004,196,a,2026-12-31T04:27:32.363908
+423,Shaw,Luke,Shaw,Man Utd,16,2,4.2,42,2.8,2113,1238,a,2026-12-31T04:27:32.363908
+424,Amass,Harry,Amass,Man Utd,16,2,3.9,39,0.2,72,113,a,2026-12-31T04:27:32.363908
+426,B.Fernandes,Bruno,Borges Fernandes,Man Utd,16,3,11.8,118,22.1,27963,18704,a,2026-12-31T04:27:32.363908
+427,Mbeumo,Bryan,Mbeumo,Man Utd,16,3,7.5,75,10.5,2857,19719,a,2026-12-31T04:27:32.363908
+429,Rashford,Marcus,Rashford,Man Utd,16,3,6.9,69,3.0,79017,3141,a,2026-12-31T04:27:32.363908
+431,Amad,Amad,Diallo,Man Utd,16,3,5.6,56,0.3,65,225,a,2026-12-31T04:27:32.363908
+432,Mainoo,Kobbie,Mainoo,Man Utd,16,3,5.5,55,1.0,943,614,a,2026-12-31T04:27:32.363908
+434,J.Fletcher,Jack,Fletcher,Man Utd,16,3,4.8,48,0.0,9,6,a,2026-12-31T04:27:32.363908
+435,Lacey,Shea,Lacey,Man Utd,16,3,4.9,49,0.1,86,211,a,2026-12-31T04:27:32.363908
+437,Bendito Mantato,Bendito,Mantato,Man Utd,16,3,4.3,43,0.1,50,93,a,2026-12-31T04:27:32.363908
+438,Fletcher,Tyler,Fletcher,Man Utd,16,3,4.3,43,0.3,48,193,a,2026-12-31T04:27:32.363908
+440,Zirkzee,Joshua,Zirkzee,Man Utd,16,4,5.2,52,0.4,120,642,a,2026-12-31T04:27:32.363908
+683,Armer,Daniel,Armer,Man Utd,16,2,4.0,40,0.0,19,8,a,2026-12-31T04:27:32.363908
+684,Munro,Reece,Munro,Man Utd,16,2,4.0,40,0.0,26,10,a,2026-12-31T04:27:32.363908
+405,N.Gonzalez,Nico,González Iglesias,Newcastle,17,3,5.5,55,0.2,86,150,a,2026-12-31T04:27:32.363908
+442,Pope,Nick,Pope,Newcastle,17,1,4.8,48,0.8,68,327,a,2026-12-31T04:27:32.363908
+443,Gillespie,Mark,Gillespie,Newcastle,17,1,4.4,44,0.0,6,10,a,2026-12-31T04:27:32.363908
+445,Thiaw,Malick,Thiaw,Newcastle,17,2,4.9,49,1.9,1151,4030,a,2026-12-31T04:27:32.363908
+446,Schär,Fabian,Schär,Newcastle,17,2,4.8,48,0.2,97,168,a,2026-12-31T04:27:32.363908
+447,Botman,Sven,Botman,Newcastle,17,2,4.9,49,0.5,138,408,a,2026-12-31T04:27:32.363908
+449,Hall,Lewis,Hall,Newcastle,17,2,5.3,53,18.6,14693,21165,a,2026-12-31T04:27:32.363908
+453,Barnes,Harvey,Barnes,Newcastle,17,3,6.8,68,29.8,148410,15141,a,2026-12-31T04:27:32.363908
+454,Elanga,Anthony,Elanga,Newcastle,17,3,5.9,59,2.0,227,1280,a,2026-12-31T04:27:32.363908
+456,J.Ramsey,Jacob,Ramsey,Newcastle,17,3,4.8,48,0.2,264,173,a,2026-12-31T04:27:32.363908
+457,J.Murphy,Jacob,Murphy,Newcastle,17,3,5.9,59,0.3,1055,1203,a,2026-12-31T04:27:32.363908
+458,Joelinton,Joelinton Cássio,Apolinário de Lira,Newcastle,17,3,5.4,54,0.0,86,132,a,2026-12-31T04:27:32.363908
+459,L.Miley,Lewis,Miley,Newcastle,17,3,5.5,55,0.1,51,68,a,2026-12-31T04:27:32.363908
+460,Willock,Joe,Willock,Newcastle,17,3,5.0,50,0.3,110,502,a,2026-12-31T04:27:32.363908
+461,Touré,Bazoumana,Touré,Newcastle,17,3,5.6,56,0.1,21,57,a,2026-12-31T04:27:32.363908
+462,Steur,Sean,Steur,Newcastle,17,3,4.6,46,0.0,29,46,a,2026-12-31T04:27:32.363908
+464,Wissa,Yoane,Wissa,Newcastle,17,4,5.7,57,5.4,402,3869,a,2026-12-31T04:27:32.363908
+465,Osula,William,Osula,Newcastle,17,4,5.8,58,0.4,235,789,a,2026-12-31T04:27:32.363908
+559,Bamba,Aladji,Bamba,Newcastle,17,3,4.7,47,0.1,22,51,a,2026-12-31T04:27:32.363908
+567,Horníček,Lukás,Hornícek,Newcastle,17,1,5.0,50,1.2,288,1785,a,2026-12-31T04:27:32.363908
+593,Dedić,Amar,Dedic,Newcastle,17,2,4.3,43,0.7,90,872,a,2026-12-31T04:27:32.363908
+634,Fernandez-Pardo,Matias,Fernandez-Pardo,Newcastle,17,4,5.8,58,0.7,2504,5518,a,2026-12-31T04:27:32.363908
+659,Miley,Mason,Miley,Newcastle,17,3,4.5,45,0.1,217,222,a,2026-12-31T04:27:32.363908
+663,Pivas,Miodrag,Pivas,Newcastle,17,2,4.0,40,0.0,26,20,a,2026-12-31T04:27:32.363908
+664,Salia,Vakhtang,Salia,Newcastle,17,4,4.5,45,0.2,165,376,a,2026-12-31T04:27:32.363908
+665,Mills,Michael,Mills,Newcastle,17,3,4.5,45,0.0,24,21,a,2026-12-31T04:27:32.363908
+666,Thompson,Kyran,Thompson,Newcastle,17,3,4.5,45,0.0,26,19,a,2026-12-31T04:27:32.363908
+681,Bernardinho Cá,Afner,Bernardinho Cá,Newcastle,17,4,4.5,45,0.0,231,104,a,2026-12-31T04:27:32.363908
+167,Delap,Liam,Delap,Nott'm Forest,18,4,5.3,53,2.5,17310,4833,a,2026-12-31T04:27:32.363908
+467,Sels,Matz,Sels,Nott'm Forest,18,1,4.9,49,1.2,800,716,a,2026-12-31T04:27:32.363908
+468,John,John Victor,Maciel Furtado,Nott'm Forest,18,1,4.4,44,0.1,15,19,a,2026-12-31T04:27:32.363908
+469,N.Williams,Neco,Williams,Nott'm Forest,18,2,4.7,47,3.9,1980,4184,a,2026-12-31T04:27:32.363908
+471,Milenković,Nikola,Milenković,Nott'm Forest,18,2,5.4,54,0.7,353,281,a,2026-12-31T04:27:32.363908
+472,Murillo,Murillo,Costa dos Santos,Nott'm Forest,18,2,5.5,55,1.7,1635,1539,a,2026-12-31T04:27:32.363908
+473,Aina,Ola,Aina,Nott'm Forest,18,2,4.0,40,1.0,476,797,a,2026-12-31T04:27:32.363908
+474,Jair Cunha,Jair,Paula da Cunha Filho,Nott'm Forest,18,2,4.4,44,0.3,445,507,a,2026-12-31T04:27:32.363908
+476,O.Richards,Omar,Richards,Nott'm Forest,18,2,3.9,39,0.2,81,143,a,2026-12-31T04:27:32.363908
+478,Netz,Luca,Netz,Nott'm Forest,18,2,4.4,44,0.0,63,11,a,2026-12-31T04:27:32.363908
+480,Gibbs-White,Morgan,Gibbs-White,Nott'm Forest,18,3,7.9,79,12.5,16596,25281,a,2026-12-31T04:27:32.363908
+482,Hudson-Odoi,Callum,Hudson-Odoi,Nott'm Forest,18,3,5.7,57,0.1,46,91,a,2026-12-31T04:27:32.363908
+486,McAtee,James,McAtee,Nott'm Forest,18,3,5.5,55,0.1,66,42,a,2026-12-31T04:27:32.363908
+487,Dominguez,Nicolás,Domínguez,Nott'm Forest,18,3,4.7,47,0.0,22,11,a,2026-12-31T04:27:32.363908
+488,I.Sangaré,Ibrahim,Sangaré,Nott'm Forest,18,3,4.6,46,0.3,516,233,a,2026-12-31T04:27:32.363908
+489,Yates,Ryan,Yates,Nott'm Forest,18,3,4.3,43,1.0,926,1344,a,2026-12-31T04:27:32.363908
+490,Wood,Chris,Wood,Nott'm Forest,18,4,5.6,56,0.6,142,351,a,2026-12-31T04:27:32.363908
+491,Igor Jesus,Igor Jesus,Maciel da Cruz,Nott'm Forest,18,4,5.6,56,1.1,578,816,a,2026-12-31T04:27:32.363908
+493,Kalimuendo,Arnaud,Kalimuendo,Nott'm Forest,18,4,5.3,53,0.0,22,29,a,2026-12-31T04:27:32.363908
+558,Schlager,Xaver,Schlager,Nott'm Forest,18,3,4.9,49,0.1,201,457,a,2026-12-31T04:27:32.363908
+590,Benda,Steven,Benda,Nott'm Forest,18,1,4.5,45,0.1,38,53,a,2026-12-31T04:27:32.363908
+679,McDonnell,Grady,McDonnell,Nott'm Forest,18,3,4.5,45,0.0,32,9,a,2026-12-31T04:27:32.363908
+112,Van Hecke,Jan Paul,van Hecke,Spurs,19,2,5.1,51,19.1,17233,24893,a,2026-12-31T04:27:32.363908
+496,Kinsky,Antonín,Kinský,Spurs,19,1,4.5,45,16.2,12358,12306,a,2026-12-31T04:27:32.363908
+498,Senesi,Marcos,Senesi Barón,Spurs,19,2,5.6,56,2.6,231,1394,a,2026-12-31T04:27:32.363908
+499,Pedro Porro,Pedro,Porro Sauceda,Spurs,19,2,5.3,53,5.0,2567,4832,a,2026-12-31T04:27:32.363908
+502,Robertson,Andrew,Robertson,Spurs,19,2,4.3,43,2.9,2988,5931,a,2026-12-31T04:27:32.363908
+503,Van de Ven,Micky,van de Ven,Spurs,19,2,5.0,50,3.6,2541,3343,a,2026-12-31T04:27:32.363908
+506,Udogie,Destiny,Udogie,Spurs,19,2,4.4,44,0.3,79,184,a,2026-12-31T04:27:32.363908
+508,Davies,Ben,Davies,Spurs,19,2,3.8,38,0.9,2426,934,a,2026-12-31T04:27:32.363908
+509,Byfield,Jun'ai,Byfield,Spurs,19,2,4.0,40,0.1,32,35,a,2026-12-31T04:27:32.363908
+510,Rowswell,James,Rowswell,Spurs,19,2,3.9,39,0.1,87,67,a,2026-12-31T04:27:32.363908
+514,Tel,Mathys,Tel,Spurs,19,3,5.6,56,0.2,273,142,a,2026-12-31T04:27:32.363908
+515,Maddison,James,Maddison,Spurs,19,3,6.3,63,2.1,6585,12357,a,2026-12-31T04:27:32.363908
+516,Bentancur,Rodrigo,Bentancur,Spurs,19,3,5.4,54,0.1,22,53,a,2026-12-31T04:27:32.363908
+519,Gallagher,Conor,Gallagher,Spurs,19,3,5.2,52,0.1,42,126,a,2026-12-31T04:27:32.363908
+520,Bergvall,Lucas,Bergvall,Spurs,19,3,5.3,53,0.1,31,44,a,2026-12-31T04:27:32.363908
+521,Kulusevski,Dejan,Kulusevski,Spurs,19,3,6.5,65,0.0,71,120,a,2026-12-31T04:27:32.363908
+522,Gray,Archie,Gray,Spurs,19,3,4.8,48,0.2,119,174,a,2026-12-31T04:27:32.363908
+524,Olusesi,Callum,Olusesi,Spurs,19,3,4.3,43,0.6,78,514,a,2026-12-31T04:27:32.363908
+525,Fernandes,Mateus,Fernandes,Spurs,19,3,5.5,55,0.6,155,395,a,2026-12-31T04:27:32.363908
+526,Solanke,Dominic,Solanke-Mitchell,Spurs,19,4,5.8,58,1.0,706,2501,a,2026-12-31T04:27:32.363908
+601,Williams-Barnett,Luca,Williams-Barnett,Spurs,19,3,4.4,44,0.5,1255,1702,a,2026-12-31T04:27:32.363908
+671,Gunter,Luca,Gunter,Spurs,19,1,3.9,39,0.0,239,50,a,2026-12-31T04:27:32.363908
+689,Knightbridge,Jacob,Knightbridge,Spurs,19,1,4.0,40,0.0,58,10,a,2026-12-31T04:27:32.363908
+501,Danso,Kevin,Danso,Sunderland,20,2,5.0,50,0.2,1088,227,a,2026-12-31T04:27:32.363908
+529,Roefs,Robin,Roefs,Sunderland,20,1,4.8,48,2.2,1785,1554,a,2026-12-31T04:27:32.363908
+531,Ellborg,Melker,Ellborg,Sunderland,20,1,4.4,44,0.1,20,23,a,2026-12-31T04:27:32.363908
+532,Ballard,Daniel,Ballard,Sunderland,20,2,4.7,47,0.7,205,173,a,2026-12-31T04:27:32.363908
+533,Mukiele,Nordi,Mukiele,Sunderland,20,2,5.3,53,1.7,2918,1551,a,2026-12-31T04:27:32.363908
+534,Hume,Trai,Hume,Sunderland,20,2,4.2,42,3.7,15221,3226,a,2026-12-31T04:27:32.363908
+536,Reinildo,Reinildo,Mandava,Sunderland,20,2,4.4,44,0.2,151,147,a,2026-12-31T04:27:32.363908
+539,O'Nien,Luke,O'Nien,Sunderland,20,2,3.9,39,3.4,8501,2435,a,2026-12-31T04:27:32.363908
+542,E.Le Fée,Enzo,Le Fée,Sunderland,20,3,5.6,56,1.5,264,1173,a,2026-12-31T04:27:32.363908
+545,Sadiki,Noah,Sadiki,Sunderland,20,3,4.7,47,0.3,1586,541,a,2026-12-31T04:27:32.363908
+550,Jocelin.T,Djiamgone Jocelin Ta,Bi,Sunderland,20,3,4.9,49,0.0,8,5,a,2026-12-31T04:27:32.363908
+551,N.Angulo,Nilson,Angulo,Sunderland,20,3,4.9,49,0.1,63,94,a,2026-12-31T04:27:32.363908
+553,Isidor,Wilson,Isidor,Sunderland,20,4,5.3,53,0.7,697,863,a,2026-12-31T04:27:32.363908
+613,Ahoka,Jules,Ahoka,Sunderland,20,3,4.4,44,0.4,2057,767,a,2026-12-31T04:27:32.363908
+646,Fofana,Malick,Fofana,Sunderland,20,3,5.3,53,0.0,22,26,a,2026-12-31T04:27:32.363908
+651,J.Angulo,Juan,Angulo,Sunderland,20,4,4.4,44,0.6,911,1018,a,2026-12-31T04:27:32.363908
+668,Tutierov,Tymur,Tutierov,Sunderland,20,3,4.6,46,0.0,51,35,a,2026-12-31T04:27:32.363908
+675,Proctor,Tom,Proctor,Sunderland,20,3,4.5,45,0.0,22,16,a,2026-12-31T04:27:32.363908
+677,Jones,Jenson,Jones,Sunderland,20,2,4.0,40,0.0,56,27,a,2026-12-31T04:27:32.363908
+685,Whittaker,Jack,Whittaker,Sunderland,20,3,4.5,45,0.0,40,10,a,2026-12-31T04:27:32.363908
+694,Kindon,Ben,Kindon,Sunderland,20,2,4.0,40,0.0,17,0,a,2026-12-31T04:27:32.363908
+695,Scott,Felix,Scott,Sunderland,20,3,4.5,45,0.0,27,0,a,2026-12-31T04:27:32.363908
